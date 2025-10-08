@@ -1,0 +1,13 @@
+<!-- home/navbar.html -->
+<nav style="background-color: #f39c12; padding: 10px; text-align: center;">
+  <a href="{% url 'home' %}" style="margin: 0 15px; color: white; text-decoration: none; font-weight: bold;">Home</a>
+  <a href="{% url 'menu' %}" style="margin: 0 15px; color: white; text-decoration: none; font-weight: bold;">Menu</a>
+  <a href="{% url 'contact' %}" style="margin: 0 15px; color: white; text-decoration: none; font-weight: bold;">Contact</a>
+
+  {%if user.is_authenticated or user.is_save%}
+  <a href="{% url 'logout' %}" style="margin: 0 15px; color: white; text-decoration: none; font-weight: bold;">Logout</a>
+  {%else%}
+  <a href="{% url 'register' %}" style="margin: 0 15px; color: white; text-decoration: none; font-weight: bold;">Register</a>
+  <a href="{% url 'login' %}" style="margin: 0 15px; color: white; text-decoration: none; font-weight: bold;">login</a>
+  {%endif%}
+</nav>

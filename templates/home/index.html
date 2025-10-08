@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Taste Haven</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fffaf0;
+      color: #333;
+    }
+    header {
+      background-color: #e67e22;
+      color: white;
+      padding: 30px;
+      text-align: center;
+    }
+    nav {
+      background-color: #f39c12;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 20px;
+    }
+    .menu-item {
+      margin-bottom: 20px;
+    }
+    footer {
+      background-color: #e67e22;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+   
+   
+  <header>
+   
+    <h1>Welcome to {{main.name}} 🍛</h1>
+    <p>{{main.desc}}</p>
+    <p>Hello {{user.username}} welcome to our kithen</p>
+    
+
+
+
+  </header>
+  
+ 
+    {% include "home/navbar.html" %}
+
+  <section id="menu" style="text-align: center;">
+    <h2>Our Menu</h2>
+    {%for item in items %}
+    <div class="menu-item">
+      <h3>{{item.item_name}}-GH₵{{item.price}}</h3>
+    </div>
+    {%endfor%}
+
+  
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 456 Tasty Lane, Accra</p>
+    <p>📞 {{cont.phone}}</p>
+    <p>📧 {{cont.email}}</p>
+    <p>📧 {{cont.message}}</p>
+
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Taste Haven. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

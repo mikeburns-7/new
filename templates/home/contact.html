@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fefefe;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header {
+      background-color: #2980b9;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .contact-section {
+      padding: 30px;
+      max-width: 600px;
+      margin: auto;
+    }
+    .contact-section h2 {
+      color: #2980b9;
+    }
+    .contact-info {
+      margin-top: 20px;
+    }
+    .contact-info p {
+      margin: 10px 0;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Contact Us</h1>
+    <p>We’d love to hear from you!</p>
+  </header>
+  {% include "home/navbar.html" %}
+
+  <div class="contact-section">
+    <h2>Get in Touch</h2>
+    <div class="contact-info">
+    <p>📍 456 Tasty Lane, Accra</p>
+    <p>📞 {{cont.phone}}</p>
+    <p>📧 {{cont.email}}</p>
+    <p>📧 {{cont.message}}</p>
+    </div>
+  </div>
+
+</body>
+</html>
